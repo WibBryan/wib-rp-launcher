@@ -1,21 +1,18 @@
 {
-  "Online": true,
-  "Players": 1,
-  "MaxPlayers": 10,
-  "Map": "WIB EastCoast",
-  "ServerName": "WIB RP",
-  "Code": "XLNVZ716",
-  "HostSteamId": "76561198978120901",
+  "Online": false,
+  "Players": 0,
+  "MaxPlayers": 0,
+  "Map": "",
+  "ServerName": "",
+  "Code": "",
+  "HostSteamId": "",
   "Version": "0.7.0",
   "Protocol": 11,
-  "ConnectedNames": [
-    "Bryan Wib"
-  ],
+  "ConnectedNames": [],
   "WhitelistEnabled": true,
   "Whitelist": [
     "76561199441046302",
     "76561199446533321",
-    "76561198978120901",
     "76561198721871202",
     "76561199142160974",
     "76561198760806719",
@@ -24,7 +21,8 @@
     "76561198696342794",
     "76561198749196427",
     "76561198709374606",
-    "76561198331201561"
+    "76561198331201561",
+    "76561198978120901"
   ],
   "Refused": {},
   "WlReset": "2026-11-11T21:22:10Z",
@@ -100,5 +98,5 @@
       "Since": "2026-11-15T23:58:13.7576827+01:00"
     }
   },
-  "Updated": "2026-11-23T21:57:19.1111258Z"
+  "Updated": "2026-12-24T14:51:00.3399209Z"
 }
